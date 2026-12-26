@@ -37,6 +37,7 @@
 | 4 | **Shasthosathi** | 🏥 Healthcare (64 Districts, Emergency 999) | `Dart / Flutter` | Active |
 | 5 | **school** | 🎓 Education / Web | `HTML` | Active |
 | 6 | **new-flder** | 🌐 Web Prototype | `HTML` | Prototype |
+| 7 | **prakriti.com** | 🌿 E-Commerce / Full-Stack | TypeScript, Vite, Node.js | Active |
 
 ---
 
@@ -53,6 +54,7 @@ flowchart TD
 
     Ecom --> Shoili["Shoili-Fashion (TypeScript)"]
     Ecom --> CopyShop["COPY-SHOP (TypeScript)"]
+    Ecom --> Prakriti["prakriti.com (TypeScript / Full-Stack)"]
 
     Auto --> FB["facebook-automation (Python)"]
 
